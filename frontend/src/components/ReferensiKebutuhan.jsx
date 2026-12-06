@@ -48,7 +48,7 @@ function ReferensiKebutuhan() {
           Contoh produk dan harga untuk membantu merencanakan anggaran belanja.
         </p>
         <p className="mt-1 text-xs text-gray-400">
-          Harga adalah data contoh dari API dalam USD, bukan harga pasar Indonesia.
+          Harga adalah data contoh.
         </p>
       </div>
 
